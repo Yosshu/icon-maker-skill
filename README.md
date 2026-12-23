@@ -1,9 +1,9 @@
 # icon-maker-skill
 
+**日本語** | [English](README.en.md)
+
 AIエージェントに「アイコンを作って」と頼むと、アプリの内容に合ったアイコンを描き、アプリへの組み込みまで進める skill です。
 画像生成AIやAPIキーは使わず、SVGなどのコードだけで描きます。
-
-**In English:** This is a skill for AI coding agents. It draws an app icon in code (SVG or pixel art). No image AI and no API key. You can pick from six styles. It exports a favicon, PWA icons, and iOS and Android images. The docs are in Japanese, but the agent talks to you in your language. To use it, paste this in your agent chat: "Use https://github.com/Yosshu/icon-maker-skill to make an icon for this app."
 
 <table>
   <tr>
@@ -116,4 +116,4 @@ examples/              このskillで作った作例
 
 ## ライセンス
 
-[MIT](LICENSE)
+[MIT License](LICENSE)
