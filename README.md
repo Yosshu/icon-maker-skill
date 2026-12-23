@@ -3,7 +3,7 @@
 AIエージェントに「アイコンを作って」と頼むと、アプリの内容に合ったアイコンを描き、アプリへの組み込みまで進める skill です。
 画像生成AIやAPIキーは使わず、SVGなどのコードだけで描きます。
 
-**In English:** This is a skill for AI coding agents. It draws an app icon in code (SVG or pixel art). No image AI and no API key. You can pick from six styles. It exports a favicon, PWA icons, and iOS and Android images. The docs are in Japanese, but the agent talks to you in your language.
+**In English:** This is a skill for AI coding agents. It draws an app icon in code (SVG or pixel art). No image AI and no API key. You can pick from six styles. It exports a favicon, PWA icons, and iOS and Android images. The docs are in Japanese, but the agent talks to you in your language. To use it, paste this in your agent chat: "Use https://github.com/Yosshu/icon-maker-skill to make an icon for this app."
 
 <table>
   <tr>
@@ -20,39 +20,43 @@ AIエージェントに「アイコンを作って」と頼むと、アプリの
 
 アプリはどれも架空のものです。ほかの案と元データは [examples/](examples/) にあります。
 
+## 使い方
+
+アプリを作っているチャットに、これを貼るだけです。インストールは要りません。
+
+```text
+https://github.com/Yosshu/icon-maker-skill を使って、このアプリのアイコンを作って
+```
+
+1. エージェントが、アプリの内容と今の配色を調べます。
+2. 画風と基調の色を聞かれます。アプリに合うおすすめが付くので、選ぶだけです。
+3. モチーフか構図の違う3案が、1枚の比較画像で出ます。選んで、直したい所を伝えます。
+4. 画像だけ受け取るか、アプリに組み込むかを選びます。
+
+一言添えると、質問が減ります。
+
+- 色を決めているとき: 「基調の色は紺(#1f3a5f)で」
+- 画風を決めているとき: 「ドット絵で」
+- 任せるとき: 「おまかせで」
+
+頼まれるまで、GitHubへのpushやcommitはしない決まりにしています。ただし、これはエージェントへの指示で、強制する仕組みではありません。より確実にしたいときは、「pushしないで」と添えてください。
+
+コマンドを実行できるエージェントと、Node.js 18.3以上、npm が必要です。会話だけのAIでは使えません。URLを貼る使い方は Claude Code で動きました。Codex CLI、Cursor、Gemini CLI では、まだ試していません。
+
 ## AIエージェントへ
 
 このリポジトリを渡されて「アイコンを作って」と頼まれたら、次のとおりに進めてください。
 
 - **読むファイル**: [skills/icon-maker/SKILL.md](skills/icon-maker/SKILL.md)。手順はすべてここから始まります。必要になった資料だけを、SKILL.md の案内に従って読んでください。
 - **インストールせずに、その場で使う**: このリポジトリを、アプリのフォルダの外(一時フォルダなど)に置きます。SKILL.md の `<skill>` を、その中の `skills/icon-maker` の絶対パスに読み替えて、手順どおりに進めてください。
-- **インストールして使う**: ユーザが望んだときだけ、下の「インストール」のとおりに、`skills/icon-maker` フォルダを手でコピーします。ほかの方法(インストーラや外部のコマンド)は使わないでください。
+- **インストールして使う**: ユーザが望んだときだけ、下の「何度も使うとき」のとおりに、`skills/icon-maker` フォルダを手でコピーします。ほかの方法(インストーラや外部のコマンド)は使わないでください。
+- **GitHubに上げない**: ユーザが頼むまで、commit、push、プルリクエストの作成をしないでください。画像はチャットで見せてください。
 
-どちらの場合も、最初に1回だけ `skills/icon-maker` の中で `npm ci --ignore-scripts` を実行します。アプリの package.json には何も足しません。
+最初に1回だけ、`skills/icon-maker` の中で `npm ci --ignore-scripts` を実行します。アプリの package.json には何も足しません。
 
-## 使い方
+## 何度も使うとき
 
-Node.js 18.3以上と npm が必要です。
-
-アプリを開いた状態で、エージェントに頼みます。
-
-> icon-makerで、このアプリのアイコンを作って
-
-画風を決めているとき:
-
-> icon-makerで、ドット絵のアイコンを作って。色は紺と黄色で
-
-任せるとき:
-
-> icon-makerで、アイコンをおまかせで作って
-
-エージェントは、アプリの内容を調べ、足りないことだけを1回聞き、方向性の違う3案を1枚の比較画像で見せます。選んで直したあと、必要なサイズを書き出して組み込みます。今あるファイルを変える前には、一覧を見せて確認します。
-
-「icon-makerで」と名前を付けるのは、エージェントによっては、skillの名前しか先に読み込まないためです。
-
-## インストール
-
-`skills/icon-maker` フォルダを、エージェントがskillを読む場所にコピーします。このフォルダだけで動きます。
+`skills/icon-maker` フォルダを、エージェントがskillを読む場所にコピーすると、URLを貼らずに使えます。このフォルダだけで動きます。
 
 | エージェント | 置き場所(全部のアプリで使う場合) |
 |---|---|
@@ -69,11 +73,7 @@ Claude Code の例(macOS、Linux)。このリポジトリの一番上のフォ�
 mkdir -p ~/.claude/skills && cp -R skills/icon-maker ~/.claude/skills/
 ```
 
-```bash
-cd ~/.claude/skills/icon-maker && npm ci --ignore-scripts
-```
-
-2つ目を省いても、最初に使うときにエージェントが実行します。消すときは、コピーしたフォルダを消すだけです。
+コピーしたあとは、「icon-makerで、このアプリのアイコンを作って」と頼みます。名前を付けるのは、エージェントによっては、skillの名前しか先に読み込まないためです。必要なパッケージは、最初に使うときにエージェントが入れます。消すときは、コピーしたフォルダを消すだけです。
 
 ## 書き出すもの
 
