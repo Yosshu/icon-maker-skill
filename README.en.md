@@ -41,7 +41,7 @@ Add a few words to get fewer questions.
 
 The agent is told not to commit or push to GitHub until you ask. This is only an instruction, so it cannot fully block it. To be safer, add "do not push".
 
-You need an agent that can run commands, Node.js 18.3 or later, and npm. It does not work with chat-only AI. Pasting the URL worked in Claude Code. We have not tried it in Codex CLI, Cursor, or Gemini CLI yet.
+You need an agent that can run commands, Node.js 18.3 or later, and npm. It does not work with chat-only AI.
 
 The skill's own files are in Japanese, but the agent is told to talk to you in your language.
 
