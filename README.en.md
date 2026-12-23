@@ -30,8 +30,9 @@ Use https://github.com/Yosshu/icon-maker-skill to make an icon for this app
 
 1. The agent looks at your app and its colors.
 2. It asks you for a style and a main color. It suggests ones that fit your app, so you just choose.
-3. It shows three ideas in one image. Each has a different subject or layout. Choose one, and say what to change.
-4. Choose to get only the images, or to add the icon to your app.
+3. It shows three ideas in one image. Each has a different subject or layout. Choose the one you like.
+4. Say what to change, such as "make it cuter" or "use a navy background". The agent changes the icon you chose, and shows it next to the old one. You can do this as many times as you like.
+5. When you are happy with it, choose to get only the images, or to add the icon to your app.
 
 Add a few words to get fewer questions.
 

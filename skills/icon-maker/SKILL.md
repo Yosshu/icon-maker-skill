@@ -102,17 +102,28 @@ node <skill>/scripts/sheet.mjs <work>/a.svg <work>/b.svg <work>/c.svg --out <wor
 
 `sheet.png` をチャットに画像として出し、各案の狙いを1文ずつ添える。画像を出せない環境では、ファイルの場所を伝える。
 おすすめを1つと、その理由も言う。
+選んだ案は何度でも直せること、2つの案を混ぜてもよいことも伝える。
 
 ### 6. 直す
 
-選ばれた案を、要望に沿って直す。直すたびに手順4の検査と確認をする。元の案は残し、`a-2.svg` のように名前を変えて保存する。
+選ばれた案をもとに、要望に沿って直す。「これで決定」と言われるまで、何度でも繰り返す。
+
+- 要望がはっきりしているとき(「背景を紺に」など)は、直した案を1つ出す。
+- 要望に幅があるとき(「もう少しかわいく」など)や、いくつか見たいと言われたときは、方向を変えて3つ出す。
+- 頼まれていない所は変えない。
+- 前の案は消さず、`a-2.svg`、`a-3.svg` のように番号を増やして保存する。前の案に戻りたいと言われたら、そこから続ける。
+- 直すたびに手順4の検査と確認をし、もとの案と並べた比較画像をチャットで見せる。何を変えたかも1文で添える。
+
+```bash
+node <skill>/scripts/sheet.mjs <work>/a.svg <work>/a-2.svg --labels A,A-2 --out <work>/sheet-2.png
+```
 
 ### 7. 書き出して渡す
 
-[references/platforms.md](references/platforms.md) を読む。まず作業用のフォルダに書き出す。
+[references/platforms.md](references/platforms.md) を読む。まず、決まった案を作業用のフォルダに書き出す。
 
 ```bash
-node <skill>/scripts/export.mjs <work>/a-2.svg --out <work>/export --targets web,pwa
+node <skill>/scripts/export.mjs <work>/a-3.svg --out <work>/export --targets web,pwa
 ```
 
 `--targets` は、アプリに必要なものだけを `web,pwa,ios,android` から選ぶ。
