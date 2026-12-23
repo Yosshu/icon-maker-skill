@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <g id="background">
+    <rect x="-176" y="-176" width="864" height="864" fill="#6b1f33"/>
+  </g>
+  <g id="foreground">
+    <g transform="translate(4 18) rotate(-20 256 256)" fill="none" stroke="#f8d58a" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+      <!-- ベル -->
+      <path d="M330 222C380 222 416 190 436 142V302C416 254 380 222 330 222z" fill="#f0884a" stroke="none"/>
+      <path d="M62 222H330C380 222 416 190 436 142V302C416 254 380 222 330 222"/>
+      <path d="M62 200V244"/>
+      <!-- 折り返す管 -->
+      <path d="M170 222H142A52 52 0 0 0 142 326H318A52 52 0 0 0 330 222"/>
+      <!-- 指で押す所 -->
+      <path d="M182 170V326M234 170V326M286 170V326"/>
+    </g>
+  </g>
+  <g id="foreground-small" display="none">
+    <g fill="none" stroke="#f8d58a" stroke-width="44" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M432 64V320L304 192z" fill="#f8d58a"/>
+      <path d="M48 192H320"/>
+      <path d="M176 192V96M272 192V96"/>
+      <path d="M144 192Q80 192 80 272T144 352H288Q352 352 352 272"/>
+    </g>
+  </g>
+</svg>

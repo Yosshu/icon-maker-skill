@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="key">
+      <path clip-rule="evenodd" d="M256 40Q264 40 272 47L398 154Q410 164 410 180V256Q410 280 386 280H290V312H346Q354 312 354 320V348Q354 356 346 356H290V384H362Q370 384 370 392V424Q370 432 362 432H290V446Q290 468 268 468H244Q222 468 222 446V280H126Q102 280 102 256V180Q102 164 114 154L240 47Q248 40 256 40zM216 156V228H296V156z"/>
+    </clipPath>
+  </defs>
+  <g id="background">
+    <rect x="-176" y="-176" width="864" height="864" fill="#ffcb4d"/>
+  </g>
+  <g id="foreground">
+    <g clip-path="url(#key)">
+      <rect width="512" height="512" fill="#e4573d"/>
+      <path d="M256 20L430 170V480H262V280H330V190z" fill="#b93b2b"/>
+      <rect x="222" y="280" width="68" height="24" fill="#93291f"/>
+    </g>
+  </g>
+  <g id="foreground-small" display="none">
+    <path fill-rule="evenodd" d="M256 32L432 176V288H288V320H352V384H288V416H384V480H224V288H80V176zM208 144V224H304V144z" fill="#d9452f"/>
+  </g>
+</svg>

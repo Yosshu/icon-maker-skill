@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <g id="background">
+    <rect x="-176" y="-176" width="864" height="864" fill="#f7ead2"/>
+  </g>
+  <g id="foreground" fill="none" stroke="#22305a" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 色の面は、線から右上へずらす -->
+    <path d="M138 294V132C138 88 170 64 214 64C272 64 294 104 306 152C318 198 344 220 378 230C410 238 426 260 426 292V294z" fill="#ec6a52" stroke="none"/>
+    <path d="M112 316V148C112 104 144 80 188 80C246 80 268 120 280 168C292 214 318 236 352 246C384 254 400 276 400 308V316z"/>
+    <path d="M112 316V408Q112 432 136 432H376Q400 432 400 408V316"/>
+    <path d="M184 328V376M256 328V376M328 328V376"/>
+  </g>
+  <g id="foreground-small" display="none">
+    <path d="M80 304V144Q80 48 176 48C256 48 272 96 288 160C304 208 336 224 368 232Q432 248 432 304z" fill="#ec6a52"/>
+    <path d="M80 304V144Q80 48 176 48C256 48 272 96 288 160C304 208 336 224 368 232Q432 248 432 304V448H80V304H432" fill="none" stroke="#22305a" stroke-width="40" stroke-linejoin="round"/>
+    <path d="M200 320V384M312 320V384" stroke="#22305a" stroke-width="40"/>
+  </g>
+</svg>

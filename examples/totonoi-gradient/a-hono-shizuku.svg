@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="80" y1="0" x2="432" y2="512">
+      <stop offset="0" stop-color="#4a1526"/><stop offset="1" stop-color="#1c0d1f"/>
+    </linearGradient>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="256" cy="300" r="300">
+      <stop offset="0" stop-color="#ff6a3d" stop-opacity=".55"/><stop offset="1" stop-color="#ff6a3d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fire" gradientUnits="userSpaceOnUse" x1="270" y1="52" x2="230" y2="472">
+      <stop offset="0" stop-color="#ffe08a"/><stop offset=".38" stop-color="#ff9a3f"/><stop offset="1" stop-color="#e2304c"/>
+    </linearGradient>
+    <linearGradient id="fireSide" gradientUnits="userSpaceOnUse" x1="250" y1="160" x2="420" y2="380">
+      <stop offset="0" stop-color="#ffd36b" stop-opacity="0"/><stop offset="1" stop-color="#ffd36b" stop-opacity=".75"/>
+    </linearGradient>
+    <linearGradient id="water" gradientUnits="userSpaceOnUse" x1="220" y1="230" x2="290" y2="440">
+      <stop offset="0" stop-color="#e9fff6"/><stop offset=".45" stop-color="#5fdcd0"/><stop offset="1" stop-color="#1187b0"/>
+    </linearGradient>
+  </defs>
+  <g id="background">
+    <rect x="-176" y="-176" width="864" height="864" fill="url(#bg)"/>
+    <rect x="-176" y="-176" width="864" height="864" fill="url(#glow)"/>
+  </g>
+  <g id="foreground">
+    <path d="M292 48C292 132 416 196 416 316A160 160 0 0 1 96 316C96 212 224 164 292 48z" fill="url(#fire)"/>
+    <path d="M292 48C292 132 416 196 416 316A160 160 0 0 1 256 476C340 440 372 380 360 300C348 216 276 160 292 48z" fill="url(#fireSide)"/>
+    <path d="M256 214C276 262 336 296 336 354A80 80 0 0 1 176 354C176 296 236 262 256 214z" fill="url(#water)"/>
+    <path d="M206 350A50 50 0 0 0 240 398" fill="none" stroke="#ffffff" stroke-opacity=".75" stroke-width="16" stroke-linecap="round"/>
+  </g>
+  <g id="foreground-small" display="none">
+    <path d="M288 16C288 112 448 176 448 304A192 176 0 0 1 64 304C64 192 224 144 288 16z" fill="url(#fire)"/>
+    <path d="M256 192C288 256 352 288 352 352A96 80 0 0 1 160 352C160 288 224 256 256 192z" fill="#7be8dc"/>
+  </g>
+</svg>

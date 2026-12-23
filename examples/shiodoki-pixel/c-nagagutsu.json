@@ -1,0 +1,51 @@
+{
+  "size": 16,
+  "palette": {
+    "n": "#234a73",
+    "s": "#2a93a8",
+    "t": "#a5ebe2",
+    "d": "#1d7590",
+    "Y": "#ffc72e",
+    "y": "#ee9a14",
+    "w": "#fff0a3",
+    "W": "#fff6e2",
+    "c": "#e2c79c",
+    "u": "#79b48a"
+  },
+  "background": [
+    "nnnnnnnnnnnnnnnn",
+    "nnnnnnnnnnnnnnnn",
+    "nnnnnnnnnnnnnnnn",
+    "nnnnnnnnnnnnnnnn",
+    "nnnnnnnnnnnnnnnn",
+    "nnnnnnnnnnnnnnnn",
+    "nnnnnnnnnnnnnnnn",
+    "nnnnnnnnnnnnnnnn",
+    "nnnnnnnnnnnnnnnn",
+    "ssssssssssssssss",
+    "ssssssssssssssss",
+    "ssttssssssssssts",
+    "sssttssssssssttt",
+    "sssssttttttttsss",
+    "ssssssssssssssss",
+    "sssdddsssssddsss"
+  ],
+  "foreground": [
+    "................",
+    "................",
+    "....WWWWWWW.....",
+    "....WWWWWcc.....",
+    ".....YYYYy......",
+    ".....wYYYy......",
+    ".....wYYYy......",
+    ".....wYYYy......",
+    ".....YYYYYy.....",
+    ".....YYYYYYYy...",
+    ".....YYYYYYYYy..",
+    ".....YYYYYYYYy..",
+    ".....uuuuuuuu...",
+    "................",
+    "................",
+    "................"
+  ]
+}

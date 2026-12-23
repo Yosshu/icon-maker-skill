@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="below"><rect x="0" y="336" width="512" height="176"/></clipPath>
+    <clipPath id="above"><path d="M0 0H512V326H394C394 346 332 360 256 360S118 346 118 326H0z"/></clipPath>
+  </defs>
+  <g id="background">
+    <rect x="-176" y="-176" width="864" height="864" fill="#ffcf5c"/>
+    <rect x="-176" y="262" width="864" height="426" fill="#0c6478"/>
+  </g>
+  <g id="foreground">
+    <!-- 水の中 -->
+    <g clip-path="url(#below)">
+      <g transform="rotate(16 256 272)">
+        <rect x="236" y="392" width="40" height="76" rx="20" fill="#2a7f8f"/>
+        <circle cx="256" cy="272" r="146" fill="#4f9aa3"/>
+      </g>
+    </g>
+    <!-- 波紋 -->
+    <ellipse cx="256" cy="330" rx="196" ry="42" fill="none" stroke="#8fd0cf" stroke-width="14"/>
+    <!-- 水の上 -->
+    <g clip-path="url(#above)">
+      <g transform="rotate(16 256 272)">
+        <rect x="236" y="52" width="40" height="110" rx="20" fill="#17324a"/>
+        <circle cx="256" cy="272" r="146" fill="#fff4de"/>
+        <path d="M110 272a146 146 0 0 1 292 0z" fill="#e8432e"/>
+        <path d="M284 129A146 146 0 0 1 402 272H342C342 210 322 160 284 129z" fill="#c22f22"/>
+        <path d="M342 272H402A146 146 0 0 1 284 415C322 380 342 330 342 272z" fill="#ead9bb"/>
+      </g>
+    </g>
+  </g>
+  <g id="background-small" display="none">
+    <rect x="-176" y="-176" width="864" height="864" fill="#ffcf5c"/>
+    <rect x="-176" y="352" width="864" height="336" fill="#0c6478"/>
+  </g>
+  <g id="foreground-small" display="none">
+    <rect x="256" y="32" width="64" height="120" fill="#17324a"/>
+    <path d="M96 288a160 160 0 0 1 320 0z" fill="#e8432e"/>
+    <path d="M96 288H416Q416 324 402 352H110Q96 324 96 288z" fill="#fff4de"/>
+  </g>
+</svg>

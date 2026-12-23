@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="disc"><circle cx="256" cy="256" r="196"/></clipPath>
+    <clipPath id="disc-small"><circle cx="256" cy="256" r="224"/></clipPath>
+  </defs>
+  <g id="background">
+    <rect x="-176" y="-176" width="864" height="864" fill="#16305c"/>
+  </g>
+  <g id="foreground">
+    <!-- 月も波も同じ円で一度に切り抜く。円の縁に下の色がにじまない -->
+    <g clip-path="url(#disc)">
+      <rect width="512" height="512" fill="#ffe08a"/>
+      <path d="M40 480V304C92 168 200 108 300 146C364 171 384 232 350 272C338 226 292 208 260 230C216 260 230 334 304 354C366 370 424 346 480 296V480z" fill="#1fa3a8"/>
+      <path d="M40 480V376C104 330 156 398 228 416C308 436 388 424 480 368V480z" fill="#0d6c83"/>
+      <path d="M62 306C112 190 204 142 290 172C322 183 342 204 348 230" fill="none" stroke="#a9e4dc" stroke-width="14" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="foreground-small" display="none">
+    <g clip-path="url(#disc-small)">
+      <rect width="512" height="512" fill="#ffe08a"/>
+      <path d="M0 512V320C48 140 190 76 310 124C396 158 412 246 360 296C340 240 276 222 242 258C208 300 248 368 336 368C404 368 460 340 512 290V512z" fill="#1597a3"/>
+      <path d="M16 330C64 164 196 104 304 146C356 168 378 210 366 250" fill="none" stroke="#e9fbf4" stroke-width="30"/>
+    </g>
+  </g>
+</svg>

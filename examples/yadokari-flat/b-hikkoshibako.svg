@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <g id="background">
+    <rect x="-176" y="-176" width="864" height="864" fill="#f3ead8"/>
+    <rect x="-176" y="380" width="864" height="308" fill="#e6d5b6"/>
+  </g>
+  <g id="foreground">
+    <!-- 葉 -->
+    <path d="M256 270C250 190 254 130 262 70C316 110 326 200 268 270z" fill="#2f8f5f"/>
+    <path d="M262 70C316 110 326 200 268 270C274 200 272 130 262 70z" fill="#1f6b48"/>
+    <path d="M246 270C236 200 190 140 122 122C110 190 160 260 232 270z" fill="#2f8f5f"/>
+    <path d="M122 122C190 140 236 200 246 270C216 212 172 160 122 122z" fill="#1f6b48"/>
+    <path d="M276 270C290 210 330 166 398 156C404 212 356 266 290 270z" fill="#2f8f5f"/>
+    <path d="M398 156C404 212 356 266 290 270C318 226 356 186 398 156z" fill="#1f6b48"/>
+    <!-- 開いたふた -->
+    <path d="M112 262L56 316H132V262z" fill="#efb877"/>
+    <path d="M400 262L456 316H380V262z" fill="#b8733a"/>
+    <!-- 箱 -->
+    <path d="M112 262H400V418Q400 438 380 438H132Q112 438 112 418z" fill="#d9975a"/>
+    <path d="M322 262H400V418Q400 438 380 438H322z" fill="#b8733a"/>
+    <rect x="224" y="262" width="56" height="84" fill="#fff6e4"/>
+  </g>
+  <g id="background-small" display="none">
+    <rect x="-176" y="-176" width="864" height="864" fill="#f3ead8"/>
+  </g>
+  <g id="foreground-small" display="none">
+    <path d="M256 256C224 176 224 96 256 32C304 96 304 176 272 256z" fill="#1f7a50"/>
+    <path d="M224 256C208 192 160 128 80 112C72 192 128 256 224 256zM288 256C304 208 352 160 432 144C440 208 384 256 288 256z" fill="#2f8f5f"/>
+    <rect x="96" y="224" width="320" height="224" fill="#c9824a"/>
+    <rect x="224" y="224" width="64" height="96" fill="#fff6e4"/>
+  </g>
+</svg>

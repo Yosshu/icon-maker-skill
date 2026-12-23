@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <!-- 線の揺れ。揺れ方の違う2枚を重ねて、太さに変化を付ける -->
+    <filter id="inkA" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".014" numOctaves="2" seed="4"/>
+      <feDisplacementMap in="SourceGraphic" scale="16" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="inkB" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="2" seed="11"/>
+      <feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <!-- 塗り。薄い下地の上に、かすれたクレヨンを重ねる -->
+    <filter id="crayon" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".02" numOctaves="2" seed="9"/>
+      <feDisplacementMap in="SourceGraphic" scale="20" xChannelSelector="R" yChannelSelector="G" result="shape"/>
+      <feTurbulence type="fractalNoise" baseFrequency=".05 .11" numOctaves="3" seed="2"/>
+      <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -7 4.7"/>
+      <feComposite in="shape" operator="in" result="rub"/>
+      <feColorMatrix in="shape" values=".62 0 0 0 .38  0 .62 0 0 .38  0 0 .62 0 .34  0 0 0 1 0"/>
+      <feMerge><feMergeNode/><feMergeNode in="rub"/></feMerge>
+    </filter>
+    <g id="ink" fill="none" stroke="#47302c" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M250 212C186 172 172 108 198 58C244 88 262 146 254 206"/>
+      <path d="M250 196C240 160 228 128 214 104"/>
+      <path d="M262 208C268 146 306 100 360 90C364 150 326 200 268 212"/>
+      <path d="M278 192C296 164 314 146 332 132"/>
+      <path d="M244 214C184 212 142 250 142 304C142 360 184 398 230 410C246 424 250 446 256 478"/>
+      <path d="M272 214C334 214 374 256 370 308C366 362 324 398 280 410C264 420 260 440 256 478"/>
+    </g>
+  </defs>
+  <g id="background">
+    <rect x="-176" y="-176" width="864" height="864" fill="#ffe9a6"/>
+  </g>
+  <g id="foreground">
+    <g transform="rotate(24 256 256)">
+    <g filter="url(#crayon)">
+      <path d="M250 214C190 170 176 110 204 62C246 92 262 146 256 214zM262 214C270 150 306 106 356 96C358 154 324 200 262 214z" fill="#64a83c"/>
+      <path d="M266 216C340 210 386 252 382 308C378 366 322 396 266 396C204 396 156 360 156 304C156 250 204 212 266 216z" fill="#ec4470"/>
+      <path d="M176 350C214 390 306 394 354 348C338 398 290 404 268 430C262 440 262 456 260 474C250 456 250 436 238 420C220 402 190 396 176 350z" fill="#fff6e6"/>
+      <path d="M190 292C192 268 204 254 222 248" fill="none" stroke="#fff6e6" stroke-width="16" stroke-linecap="round"/>
+    </g>
+    <use href="#ink" filter="url(#inkA)"/>
+    <use href="#ink" filter="url(#inkB)"/>
+    </g>
+  </g>
+  <g id="foreground-small" display="none">
+    <path d="M256 224C160 192 144 96 192 32C256 64 272 144 256 224zM272 224C272 128 336 64 432 64C432 160 368 224 272 224z" fill="#4f9440"/>
+    <circle cx="256" cy="304" r="128" fill="#e8436b"/>
+    <path d="M144 368Q256 416 368 368Q336 432 272 440L256 496L240 440Q176 432 144 368z" fill="#fff8ec"/>
+  </g>
+</svg>
