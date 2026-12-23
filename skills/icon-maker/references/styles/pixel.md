@@ -57,7 +57,7 @@ SVGを直接書かず、格子データ(JSON)を書く。1文字が1マス。`.`
 確認用のSVGとPNGを作る。
 
 ```bash
-node <skill>/scripts/pixel.mjs icon-work/a.json --out icon-work/preview --name a
+node <skill>/scripts/pixel.mjs <work>/a.json --out <work>/preview --name a
 ```
 
 `sheet.mjs`、`check.mjs`、`export.mjs` には、できたSVGではなくJSONをそのまま渡す。大きさごとに整数倍で描き直し、余りは背景を延ばして埋めるので、ぼやけない。
