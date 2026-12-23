@@ -41,7 +41,7 @@ https://github.com/Yosshu/icon-maker-skill を使って、このアプリのア�
 
 頼まれるまで、GitHubへのpushやcommitはしない決まりにしています。ただし、これはエージェントへの指示で、強制する仕組みではありません。より確実にしたいときは、「pushしないで」と添えてください。
 
-コマンドを実行できるエージェントと、Node.js 18.3以上、npm が必要です。会話だけのAIでは使えません。URLを貼る使い方は Claude Code で動きました。Codex CLI、Cursor、Gemini CLI では、まだ試していません。
+コマンドを実行できるエージェントと、Node.js 18.3以上、npm が必要です。会話だけのAIでは使えません。
 
 ## AIエージェントへ
 
