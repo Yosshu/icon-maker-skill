@@ -112,7 +112,8 @@ await run(USAGE, OPTIONS, async (values, [input]) => {
     throw new UserError(`検査に合格していません:\n  ${errors.map((problem) => problem.message).join('\n  ')}`, 'node scripts/check.mjs で内容を確かめ、直してから書き出してください。');
   }
 
-  const files = targets.flatMap((target) => PLANS[target]({ source, corner, basePath, radius: foregroundRadius(source) }));
+  const plan = { source, corner, basePath, radius: foregroundRadius(source) };
+  const files = targets.flatMap((target) => PLANS[target](plan));
   for (const file of files) file.path = join(values.out, file.path);
 
   if (values['dry-run']) {

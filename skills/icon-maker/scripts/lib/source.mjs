@@ -14,6 +14,8 @@ export async function openSource(path) {
 }
 
 // 前景が中心からどこまで届くか(幅に対する割合)。安全範囲に収めるための縮小率を決めるのに使う。
+// 検査と書き出しの両方で使うので、一度測ったら覚えておく。
 export function foregroundRadius(source) {
-  return contentRadius(source.draw({ size: source.measureSize, layer: 'foreground' }));
+  source.radius ??= contentRadius(source.draw({ size: source.measureSize, layer: 'foreground' }));
+  return source.radius;
 }

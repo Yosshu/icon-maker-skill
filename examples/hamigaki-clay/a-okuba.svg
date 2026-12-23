@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" gradientUnits="userSpaceOnUse" cx="170" cy="120" r="520">
+      <stop offset="0" stop-color="#7fd0ff"/><stop offset="1" stop-color="#2f86d8"/>
+    </radialGradient>
+    <filter id="clay" x="-20%" y="-20%" width="150%" height="150%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="18" result="soft"/>
+      <feOffset in="soft" dx="-18" dy="-22" result="up"/>
+      <feComposite in="SourceAlpha" in2="up" operator="out" result="lowerRim"/>
+      <feFlood flood-color="#2a4f9e" flood-opacity="0.5"/>
+      <feComposite in2="lowerRim" operator="in" result="dark"/>
+      <feOffset in="soft" dx="14" dy="18" result="down"/>
+      <feComposite in="SourceAlpha" in2="down" operator="out" result="upperRim"/>
+      <feFlood flood-color="#ffffff" flood-opacity="0.8"/>
+      <feComposite in2="upperRim" operator="in" result="light"/>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dx="8" dy="16" result="fall"/>
+      <feFlood flood-color="#2a4f9e" flood-opacity=".35"/>
+      <feComposite in2="fall" operator="in" result="drop"/>
+      <feMerge><feMergeNode in="drop"/><feMergeNode in="SourceGraphic"/><feMergeNode in="dark"/><feMergeNode in="light"/></feMerge>
+    </filter>
+    <filter id="foam" x="-20%" y="-20%" width="150%" height="150%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="9" result="soft"/>
+      <feOffset in="soft" dx="-9" dy="-11" result="up"/>
+      <feComposite in="SourceAlpha" in2="up" operator="out" result="lowerRim"/>
+      <feFlood flood-color="#3b6fc0" flood-opacity="0.35"/>
+      <feComposite in2="lowerRim" operator="in" result="dark"/>
+      <feOffset in="soft" dx="7" dy="9" result="down"/>
+      <feComposite in="SourceAlpha" in2="down" operator="out" result="upperRim"/>
+      <feFlood flood-color="#ffffff" flood-opacity="0.9"/>
+      <feComposite in2="upperRim" operator="in" result="light"/>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6"/>
+      <feOffset dx="4" dy="8" result="fall"/>
+      <feFlood flood-color="#3b6fc0" flood-opacity=".35"/>
+      <feComposite in2="fall" operator="in" result="drop"/>
+      <feMerge><feMergeNode in="drop"/><feMergeNode in="SourceGraphic"/><feMergeNode in="dark"/><feMergeNode in="light"/></feMerge>
+    </filter>
+  </defs>
+  <g id="background">
+    <rect x="-176" y="-176" width="864" height="864" fill="url(#bg)"/>
+  </g>
+  <g id="foreground">
+    <!-- 歯 -->
+    <path d="M256 138C222 112 112 112 102 208C96 262 130 296 140 346C150 396 158 440 192 440C230 440 216 360 256 360S282 440 320 440C354 440 362 396 372 346C382 296 416 262 410 208C400 112 290 112 256 138z" fill="#fff8ee" filter="url(#clay)"/>
+    <!-- 顔 -->
+    <ellipse cx="200" cy="248" rx="17" ry="22" fill="#26365e"/>
+    <ellipse cx="312" cy="248" rx="17" ry="22" fill="#26365e"/>
+    <path d="M228 276Q256 306 284 276" fill="none" stroke="#26365e" stroke-width="16" stroke-linecap="round"/>
+    <ellipse cx="164" cy="286" rx="24" ry="15" fill="#ff9aa8"/>
+    <ellipse cx="348" cy="286" rx="24" ry="15" fill="#ff9aa8"/>
+    <!-- 泡 -->
+    <g filter="url(#foam)">
+      <circle cx="198" cy="116" r="46" fill="#bdf0ff"/>
+    </g>
+    <g filter="url(#foam)">
+      <circle cx="318" cy="122" r="38" fill="#bdf0ff"/>
+    </g>
+    <g filter="url(#foam)">
+      <circle cx="260" cy="92" r="58" fill="#e6fbff"/>
+    </g>
+  </g>
+  <g id="foreground-small" display="none">
+    <path d="M256 144C208 96 64 96 64 224C64 288 112 320 128 384C136 432 144 464 192 464C240 464 224 384 256 384S272 464 320 464C368 464 376 432 384 384C400 320 448 288 448 224C448 96 304 96 256 144z" fill="#fff8ee"/>
+    <path d="M160 224H208V288H160zM304 224H352V288H304z" fill="#26365e"/>
+    <circle cx="256" cy="104" r="72" fill="#c4f3ff"/>
+  </g>
+</svg>

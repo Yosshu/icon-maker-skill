@@ -50,11 +50,16 @@ cd <skill> && npm ci --ignore-scripts
 ### 3. 3案を描く
 
 先に [references/design-principles.md](references/design-principles.md) と、選んだ画風のファイル1つを読む。ほかの画風のファイルは読まない。
+`references/styles/` に、下の表にないファイルがあれば、それも画風として選べる。
 
 | 画風 | 向いている雰囲気 | 読むファイル |
 |---|---|---|
 | フラット | 親しみ、分かりやすさ。迷ったらこれ | [references/styles/flat.md](references/styles/flat.md) |
 | ドット絵 | ゲーム、遊び心、懐かしさ | [references/styles/pixel.md](references/styles/pixel.md) |
+| 線画 | 上品、静か、道具らしさ | [references/styles/line.md](references/styles/line.md) |
+| グラデーション | 光、気分、移り変わり | [references/styles/gradient.md](references/styles/gradient.md) |
+| 立体風(クレイ風) | かわいさ、安心感、おもちゃらしさ | [references/styles/clay.md](references/styles/clay.md) |
+| 手描き風 | 暮らし、温かさ、日記らしさ | [references/styles/handdrawn.md](references/styles/handdrawn.md) |
 
 - 3案は、モチーフか構図を変える。色違いは1案と数えない。
 - 画風が指定されていれば、3案ともその画風にする。

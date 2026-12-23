@@ -58,7 +58,7 @@ export async function createSvgSource(text) {
   return {
     kind: 'svg',
     hasSmall,
-    measureSize: 512,
+    measureSize: 256,
     toSvg,
     draw({ size, layer = 'all', scale = 1, corner = 0 }) {
       const small = hasSmall && size * scale <= SMALL_MAX_PIXELS;
