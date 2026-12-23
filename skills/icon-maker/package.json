@@ -1,0 +1,14 @@
+{
+  "name": "icon-maker",
+  "version": "0.1.0",
+  "description": "SVGなどのコードからアプリアイコンを作るskillのスクリプト",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18.3"
+  },
+  "dependencies": {
+    "@resvg/resvg-wasm": "2.6.2"
+  }
+}
